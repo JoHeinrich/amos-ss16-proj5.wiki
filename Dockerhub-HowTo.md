@@ -59,8 +59,8 @@ If your docker container instances reside on the same host, you can use the stan
 # Create the network
 
 Use
-       $ docker network create --driver bridge <name>
-to create a new network named <name>. It uses the standard bridge driver. You can view additional information with
+       $ docker network create --driver bridge name
+to create a new network named name. It uses the standard bridge driver. You can view additional information with
 
        $ docker network inspect <name>
 and get an overview of the active networks by using
